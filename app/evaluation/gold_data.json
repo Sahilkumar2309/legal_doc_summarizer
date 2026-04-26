@@ -1,0 +1,49 @@
+[
+  {
+    "query": "What relief did A.K. Gopalan seek in this case?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_0",
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_1"
+    ]
+  },
+  {
+    "query": "Which law was challenged by A.K. Gopalan?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_2"
+    ]
+  },
+  {
+    "query": "How did the Supreme Court interpret the phrase 'procedure established by law' under Article 21?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_120",
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_121"
+    ]
+  },
+  {
+    "query": "What relationship did the Court establish between Article 21 and Article 22?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_130",
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_131"
+    ]
+  },
+  {
+    "query": "Which provision of the Preventive Detention Act was held unconstitutional?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_300",
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_301"
+    ]
+  },
+  {
+    "query": "Why was Section 14 of the Preventive Detention Act declared void?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_302",
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_303"
+    ]
+  },
+  {
+    "query": "What was the final outcome of the petition filed by A.K. Gopalan?",
+    "relevant_clause_ids": [
+      "A_K_Gopalan_vs_The_State_Of_Madras_Union_Of_India__on_19_May_1950.PDF_clause_570"
+    ]
+  }
+]

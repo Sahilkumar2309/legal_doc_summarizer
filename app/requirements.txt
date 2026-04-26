@@ -1,0 +1,64 @@
+# fastapi
+# uvicorn[standard]
+
+# # Database & ORM
+# sqlalchemy
+# pydantic
+
+# # Authentication
+# pyjwt
+# httpx
+
+# # HTTP requests
+# requests
+
+# # Document extraction
+# pdfplumber
+# python-docx
+# pytesseract
+# Pillow
+# python-magic  # For Windows MIME type detection (use python-magic on Linux/Mac)
+
+# # Chunking + tokenization
+# nltk
+# transformers
+
+# # Embeddings
+# sentence-transformers
+# torch
+
+# # Vector Database (ChromaDB)
+# chromadb
+
+# # File handling
+# python-multipart
+
+
+######### new ones ######
+
+# Use the CPU-specific index for Torch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers
+
+# Core FastAPI & Utils
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pyjwt
+httpx
+requests
+python-multipart
+
+# Document extraction
+pdfplumber
+python-docx
+pytesseract
+Pillow
+python-magic
+
+# Machine Learning & Vector DB
+nltk
+transformers
+chromadb
