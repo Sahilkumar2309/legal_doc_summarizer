@@ -642,3 +642,4 @@ LegalDocSummarizer/
 ```
 
 This structure and explanation should give you a strong base for both **using** the project and **writing a detailed academic report** about it.
+# legal_doc_summarizer
